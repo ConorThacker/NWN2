@@ -1,0 +1,20 @@
+
+{
+  "name": "nomadic-wrench-network",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.4.5"
+  },
+  "scripts": {
+    "start": "echo 'Run a local dev server like Vite or Create React App'",
+    "build": "echo 'This would be your build command, e.g., tsc && vite build'"
+  }
+}
